@@ -1,13 +1,13 @@
-<h1>Дамир Карабек · Python backend-разработчик</h1>
+<h1>Дамир Карабек · Python backend / ML-разработчик</h1>
 
 Делаю продукты, которыми пользуются люди: продавцы рынков Тараза, клиенты банка, акимат Павлодара и школы.
-Астана, 3 курс ЕНУ («Технологии ИИ»). **Ищу место для производственной практики с 8 февраля по 3 апреля 2027 (Астана, офлайн), затем стажировку или junior backend-позицию.**
+Астана, 3 курс ЕНУ («Технологии ИИ»). **Открыт к работе: junior backend-разработчик на Python или ML-инженер (поиск, RAG, внедрение ИИ). Астана, офлайн или гибрид, могу выйти с февраля 2027.**
 
 **[Попробуйте сломать мой бэкенд прямо на сайте →](https://foxfordkz-cyber.github.io/#lab)**
 
 **[Портфолио](https://foxfordkz-cyber.github.io/)** · [Резюме (PDF)](https://foxfordkz-cyber.github.io/Karabek_Damir_Resume_RU.pdf) · [Почта](mailto:karabekdamir555@gmail.com) · [Telegram](https://t.me/kayen003) · [LinkedIn](https://www.linkedin.com/in/damir-karabek-53065432b/) · [Разбор кода](ENGINEERING.md)
 
-*Python backend developer from Astana, Kazakhstan. Looking for an internship (Feb 8 – Apr 3, 2027) and junior backend roles.*
+*Python backend & ML developer from Astana, Kazakhstan. Open to junior backend / ML roles from February 2027.*
 
 ## Избранные проекты
 
