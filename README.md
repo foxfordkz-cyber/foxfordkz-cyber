@@ -1,31 +1,66 @@
-<h1>Дамир Карабек · Python backend / ML-разработчик</h1>
+<a href="https://foxfordkz-cyber.github.io/"><img src="assets/banner.svg" alt="Damir Karabek — Python backend · applied AI" width="100%"></a>
 
-Делаю продукты, которыми пользуются люди: продавцы рынков Тараза, клиенты банка, акимат Павлодара и школы.
-Астана, 3 курс ЕНУ («Технологии ИИ»). **Открыт к работе: junior backend-разработчик на Python или ML-инженер (поиск, RAG, внедрение ИИ). Астана, офлайн или гибрид, могу выйти с февраля 2027.**
+<p align="center">
+  <a href="https://foxfordkz-cyber.github.io/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=FF4F1F&center=true&vCenter=true&width=760&height=44&lines=%D0%A1%D3%99%D0%BB%D0%B5%D0%BC!+I'm+Damir+%F0%9F%91%8B;Python+backend+%C2%B7+applied+AI+%F0%9F%90%8D;AI+suggests+%E2%86%92+the+server+verifies+%E2%9C%85;2nd+place+%C2%B7+Digital+Taraz+2026+%F0%9F%8F%86;Open+to+work+%C2%B7+Astana+%C2%B7+Feb+2027+%F0%9F%9A%80" alt="Typing intro"></a>
+</p>
 
-**[Попробуйте сломать мой бэкенд прямо на сайте →](https://foxfordkz-cyber.github.io/#lab)**
+<p align="center">
+  <a href="https://foxfordkz-cyber.github.io/"><img src="https://img.shields.io/badge/%E2%86%97-Portfolio-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="Portfolio"></a>
+  <a href="https://foxfordkz-cyber.github.io/Karabek_Damir_Resume_RU.pdf"><img src="https://img.shields.io/badge/%E2%86%97-Resume-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="Resume"></a>
+  <a href="https://www.linkedin.com/in/damir-karabek-53065432b/"><img src="https://img.shields.io/badge/%E2%86%97-LinkedIn-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="LinkedIn"></a>
+  <a href="https://t.me/kayen003"><img src="https://img.shields.io/badge/%E2%86%97-Telegram-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="Telegram"></a>
+  <a href="mailto:karabekdamir555@gmail.com"><img src="https://img.shields.io/badge/%E2%86%97-Email-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=foxfordkz-cyber&color=0b0b0d&style=for-the-badge&label=%E2%9C%A6+VIEWS" alt="Profile views">
+</p>
 
-**[Портфолио](https://foxfordkz-cyber.github.io/)** · [Резюме (PDF)](https://foxfordkz-cyber.github.io/Karabek_Damir_Resume_RU.pdf) · [Почта](mailto:karabekdamir555@gmail.com) · [Telegram](https://t.me/kayen003) · [LinkedIn](https://www.linkedin.com/in/damir-karabek-53065432b/) · [Разбор кода](ENGINEERING.md)
+### 🧠 About me
 
-*Python backend & ML developer from Astana, Kazakhstan. Open to junior backend / ML roles from February 2027.*
+```yaml
+role:      Python backend developer · applied AI (RAG, LLM agents)
+now:       sole developer at Zerdeli Group, a school network — 5+ internal systems in production
+study:     B.Sc. Artificial Intelligence Technologies, ENU (Astana), year 3 · GPA 3.6
+open_to:   junior backend / ML roles · Astana on-site or hybrid · from February 2027
+principle: the model suggests, the server verifies — and I measure the result
+```
 
-## Избранные проекты
+> [!TIP]
+> **[▶ Try to break my backend live](https://foxfordkz-cyber.github.io/#lab)** — double clicks, lost responses and a swapped amount against Qadam's sale-confirmation logic, with the server log next to it.
 
-| Проект | Что это | Попробовать |
-| --- | --- | --- |
-| **[Qadam Business](https://github.com/foxfordkz-cyber/qadamx-taraz)** · 2 место, Digital Taraz | Голосовой учёт продаж и долгов для продавцов рынков. ИИ делает черновик, сервер проверяет и считает. FastAPI, PostgreSQL, React | [Приложение](https://qadamx-taraz.pages.dev/) · [API](https://qadamx-taraz.onrender.com/docs) |
-| **[Saq Bol](https://github.com/foxfordkz-cyber/qadamxbcc)** · ITU Hackathon, кейс BCC | Антифрод: задерживает перевод мошеннику, пока деньги ещё на счёте | [README с демо](https://github.com/foxfordkz-cyber/qadamxbcc) |
-| **Graph-RAG** · диплом | Поиск по технической документации с точной цитатой: BM25 + BGE-M3 + Neo4j. MRR@5 0,48 → 0,92 | — |
-| **[Green Pavlodar](https://github.com/foxfordkz-cyber/qadamxpavlodar)** | ИИ-ассистент озеленения по ТЗ акимата: смета, 3D-прогноз на 20 лет, RU/KZ | [Демо](https://green-pavlodar-mock.pages.dev/) |
-| **[TeamTrustGate](https://github.com/foxfordkz-cyber/teamtrustgate)** | LLM-агент: запросы сейлзов из Telegram → задачи Jira с дедупликацией и RICE | — |
-| **[Отбасы бюджеті](https://github.com/foxfordkz-cyber/qarzhy)** | Семейный бюджет на казахском: одна фраза → несколько записей, классификатор в браузере | [Открыть](https://foxfordkz-cyber.github.io/qarzhy/) |
-| **[Otar](https://github.com/foxfordkz-cyber/otar-android)** | Android-приложение для животноводческих хозяйств. Kotlin, Jetpack Compose, Supabase | — |
+### ⚡ Selected work
 
-## Диплом: Graph-RAG
+<p>
+  <a href="https://github.com/foxfordkz-cyber/qadamx-taraz"><img src="assets/cards/qadam.svg" width="49%" alt="Qadam Business"></a>
+  <a href="https://foxfordkz-cyber.github.io/"><img src="assets/cards/graph-rag.svg" width="49%" alt="Graph-RAG"></a>
+  <a href="https://foxfordkz-cyber.github.io/"><img src="assets/cards/saq-bol.svg" width="49%" alt="Saq Bol"></a>
+  <a href="https://github.com/foxfordkz-cyber/teamtrustgate"><img src="assets/cards/teamtrustgate.svg" width="49%" alt="TeamTrustGate"></a>
+  <a href="https://github.com/foxfordkz-cyber/qadamxpavlodar"><img src="assets/cards/green-pavlodar.svg" width="49%" alt="Green Pavlodar"></a>
+  <a href="https://github.com/foxfordkz-cyber/qarzhy"><img src="assets/cards/otbasy.svg" width="49%" alt="Otbasy Budget"></a>
+</p>
 
-![Graph-RAG: загрузка документов и анализ изменений](assets/rag-studio.png)
+<details>
+<summary><b>📸 Graph-RAG Studio — screenshot</b></summary>
+<br>
+<img src="assets/rag-studio.png" alt="Graph-RAG Studio: document upload and change analysis" width="100%">
+</details>
 
-## Стек
+### 🛠️ Stack
 
-TypeScript · React · Next.js · Node.js · Python · FastAPI · PostgreSQL · Supabase · Cloudflare Workers · Docker · Kotlin · Three.js
-RAG / GraphRAG · гибридный поиск · LLM-агенты · Qdrant · Neo4j · PyTorch
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,docker,linux,ts,react,nextjs,nodejs,threejs,pytorch,cloudflare,kotlin,githubactions&theme=dark&perline=14" alt="Python, FastAPI, PostgreSQL, Docker, Linux, TypeScript, React, Next.js, Node.js, Three.js, PyTorch, Cloudflare, Kotlin, GitHub Actions">
+</p>
+
+<p align="center"><code>RAG / GraphRAG</code> <code>hybrid search · BM25 · dense · RRF</code> <code>reranking</code> <code>LLM agents</code> <code>Qdrant</code> <code>Neo4j</code> <code>evals · Recall@k · MRR · nDCG</code></p>
+
+### 📊 Activity
+
+<img src="assets/generated/activity.svg" alt="Contribution activity for the last 12 months" width="100%">
+
+<img src="assets/generated/snake.svg" alt="Snake eating my contribution graph" width="100%">
+
+### 🧭 How I work
+
+- **AI suggests, code decides.** Money, permissions and facts are checked on the server, never trusted from a model.
+- **Numbers over adjectives.** Every claim above comes with a measurement — code walkthroughs in [ENGINEERING.md](ENGINEERING.md).
+- **Ship it.** Live demos, public APIs, and tests that run in CI.
+
+<p align="center"><sub>🇰🇿 Қазақша · Русский · English (B2) — Astana, Kazakhstan · visuals refresh daily via GitHub Actions</sub></p>
