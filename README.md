@@ -55,7 +55,11 @@ principle: the model suggests, the server verifies — and I measure the result
 
 <img src="assets/generated/activity.svg" alt="Contribution activity for the last 12 months" width="100%">
 
-<img src="assets/generated/snake.svg" alt="Snake eating my contribution graph" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/generated/snake-light.svg">
+  <img src="assets/generated/snake.svg" alt="Snake eating my contribution graph" width="100%">
+</picture>
 
 ### 🧭 How I work
 
