@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://foxfordkz-cyber.github.io/"><img src="https://img.shields.io/badge/%E2%86%97-Portfolio-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="Portfolio"></a>
   <a href="https://foxfordkz-cyber.github.io/Karabek_Damir_Resume_RU.pdf"><img src="https://img.shields.io/badge/%E2%86%97-Resume-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="Resume"></a>
-  <a href="https://www.linkedin.com/in/damir-karabek-53065432b/"><img src="https://img.shields.io/badge/%E2%86%97-LinkedIn-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/damir-karabek/"><img src="https://img.shields.io/badge/%E2%86%97-LinkedIn-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="LinkedIn"></a>
   <a href="https://t.me/kayen003"><img src="https://img.shields.io/badge/%E2%86%97-Telegram-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="Telegram"></a>
   <a href="mailto:karabekdamir555@gmail.com"><img src="https://img.shields.io/badge/%E2%86%97-Email-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="Email"></a>
   <img src="https://komarev.com/ghpvc/?username=foxfordkz-cyber&color=0b0b0d&style=for-the-badge&label=%E2%9C%A6+VIEWS" alt="Profile views">
