@@ -31,7 +31,7 @@ principle: the model suggests, the server verifies — and I measure the result
 <p>
   <a href="https://github.com/foxfordkz-cyber/qadamx-taraz"><img src="assets/cards/qadam.svg" width="49%" alt="Qadam Business"></a>
   <a href="https://foxfordkz-cyber.github.io/"><img src="assets/cards/graph-rag.svg" width="49%" alt="Graph-RAG"></a>
-  <a href="https://foxfordkz-cyber.github.io/"><img src="assets/cards/saq-bol.svg" width="49%" alt="Saq Bol"></a>
+  <a href="https://github.com/foxfordkz-cyber/qadamxbcc"><img src="assets/cards/saq-bol.svg" width="49%" alt="Saq Bol"></a>
   <a href="https://github.com/foxfordkz-cyber/teamtrustgate"><img src="assets/cards/teamtrustgate.svg" width="49%" alt="TeamTrustGate"></a>
   <a href="https://github.com/foxfordkz-cyber/qadamxpavlodar"><img src="assets/cards/green-pavlodar.svg" width="49%" alt="Green Pavlodar"></a>
   <a href="https://github.com/foxfordkz-cyber/qarzhy"><img src="assets/cards/otbasy.svg" width="49%" alt="Otbasy Budget"></a>
