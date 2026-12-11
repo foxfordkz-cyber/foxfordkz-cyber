@@ -17,9 +17,9 @@
 
 ```yaml
 role:      Python backend developer · applied AI (RAG, LLM agents)
-now:       sole developer at Zerdeli Group, a school network — 5+ internal systems in production
+now:       full-stack developer at Zerdeli Group, a school network — 5+ internal systems in production
 study:     B.Sc. Artificial Intelligence Technologies, ENU (Astana), year 3 · GPA 3.6
-open_to:   junior backend / ML roles · Astana on-site or hybrid · from February 2027
+open_to:   junior backend / ML roles · Astana on-site, hybrid or remote · from February 2027
 principle: the model suggests, the server verifies — and I measure the result
 ```
 
