@@ -35,7 +35,7 @@ Before proposing a Jira ticket, the bot looks for an existing one. The [deduplic
 
 The MRR@5 gain on my Graph-RAG card comes from a text retrieval pilot, not from an evaluation of the whole system.
 
-- **Corpus:** 20 OpenTelemetry documentation pages.
+- **Corpus:** 20 public OpenTelemetry documents.
 - **Tasks:** 16, each with a paired English and Russian wording.
 - **Labels:** provisional, not yet independently reviewed.
 - **Compared:** BM25 alone (MRR@5 0.479) against RRF fusion followed by a reranker (MRR@5 0.922).
