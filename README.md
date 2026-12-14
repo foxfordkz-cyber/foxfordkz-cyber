@@ -24,7 +24,7 @@ principle: the model suggests, the server verifies — and I measure the result
 ```
 
 > [!TIP]
-> **[▶ Try to break my backend live](https://foxfordkz-cyber.github.io/#lab)** — double clicks, lost responses and a swapped amount against Qadam's sale-confirmation logic, with the server log next to it.
+> **[▶ Try an interactive simulation of my backend](https://foxfordkz-cyber.github.io/#lab)** — double clicks, lost responses and a swapped amount against a browser-only copy of Qadam's sale-confirmation logic, with a simulated server log next to it. Nothing is sent to a server. The real backend's idempotency and concurrency checks are in [`test_ledger.py`](https://github.com/foxfordkz-cyber/qadamx-taraz/blob/main/apps/api/tests/test_ledger.py).
 
 ### ⚡ Selected work
 

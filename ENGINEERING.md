@@ -1,6 +1,6 @@
 # A short code walkthrough
 
-Three places to start if you are reviewing my work for a full-stack role. Each link opens the implementation or its tests.
+Three places to start if you are reviewing my work for a full-stack role. Each link opens the implementation or its tests. The last section explains what my retrieval numbers do and do not measure.
 
 ## 01 · From voice input to a confirmed sale
 
@@ -28,5 +28,20 @@ The [outcomes integration tests](https://github.com/foxfordkz-cyber/qadamxpavlod
 **TeamTrustGate** · Python
 
 Before proposing a Jira ticket, the bot looks for an existing one. The [deduplicator](https://github.com/foxfordkz-cyber/teamtrustg/blob/main/deduplicator.py) checks candidates from Jira and can fall back to comparing word sets. The [scoring code](https://github.com/foxfordkz-cyber/teamtrustg/blob/main/scorer.py) calculates priority in Python. The user gets a preview before a new ticket is created.
+
+## 04 · What the 0.479 → 0.922 MRR@5 measures
+
+**Graph-RAG** · thesis, retrieval pilot
+
+The MRR@5 gain on my Graph-RAG card comes from a text retrieval pilot, not from an evaluation of the whole system.
+
+- **Corpus:** 20 OpenTelemetry documentation pages.
+- **Tasks:** 16, each with a paired English and Russian wording.
+- **Labels:** provisional, not yet independently reviewed.
+- **Compared:** BM25 alone (MRR@5 0.479) against RRF fusion followed by a reranker (MRR@5 0.922).
+
+The pilot did not measure the Neo4j graph or the quality of generated answers. It only shows whether the right passages appear in the top five results.
+
+The write-up is on my portfolio: [Graph-RAG, hybrid search](https://foxfordkz-cyber.github.io/#rag).
 
 [Back to my profile](https://github.com/foxfordkz-cyber)
