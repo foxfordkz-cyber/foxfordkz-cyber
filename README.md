@@ -1,27 +1,70 @@
-# Damir Karabek
+<a href="https://foxfordkz-cyber.github.io/"><img src="assets/banner.svg" alt="Damir Karabek — Python backend · applied AI" width="100%"></a>
 
-Python backend and applied AI: FastAPI, RAG/GraphRAG, resilient services, CI and testing.
+<p align="center">
+  <a href="https://foxfordkz-cyber.github.io/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=FF4F1F&center=true&vCenter=true&width=760&height=44&lines=%D0%A1%D3%99%D0%BB%D0%B5%D0%BC!+I'm+Damir+%F0%9F%91%8B;Python+backend+%C2%B7+applied+AI+%F0%9F%90%8D;AI+suggests+%E2%86%92+the+server+verifies+%E2%9C%85;2nd+place+%C2%B7+Digital+Taraz+2026+%F0%9F%8F%86;Open+to+work+%C2%B7+Astana+%C2%B7+Feb+2027+%F0%9F%9A%80" alt="Typing intro"></a>
+</p>
 
-Astana, Kazakhstan · open to junior backend and applied AI roles, remote or on-site · [Portfolio](https://foxfordkz-cyber.github.io/) · [Résumé (PDF)](https://foxfordkz-cyber.github.io/Karabek_Damir_Resume_EN.pdf) · [LinkedIn](https://www.linkedin.com/in/damir-karabek/)
+<p align="center">
+  <a href="https://foxfordkz-cyber.github.io/"><img src="https://img.shields.io/badge/%E2%86%97-Portfolio-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="Portfolio"></a>
+  <a href="https://foxfordkz-cyber.github.io/Karabek_Damir_Resume_RU.pdf"><img src="https://img.shields.io/badge/%E2%86%97-Resume-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="Resume"></a>
+  <a href="https://www.linkedin.com/in/damir-karabek/"><img src="https://img.shields.io/badge/%E2%86%97-LinkedIn-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="LinkedIn"></a>
+  <a href="https://t.me/kayen003"><img src="https://img.shields.io/badge/%E2%86%97-Telegram-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="Telegram"></a>
+  <a href="mailto:karabekdamir555@gmail.com"><img src="https://img.shields.io/badge/%E2%86%97-Email-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=foxfordkz-cyber&color=0b0b0d&style=for-the-badge&label=%E2%9C%A6+VIEWS" alt="Profile views">
+</p>
 
-## Selected work
+### 🧠 About me
 
-**[break-my-backend](https://github.com/foxfordkz-cyber/break-my-backend)**
-A small FastAPI service built to be attacked: token-bucket rate limiting, a circuit breaker, idempotency keys and strict input validation, with a live metrics stream. 50 passing tests; CI on Python 3.11–3.13 plus a Docker smoke test. [Live instance](https://break-my-backend.onrender.com/healthz).
+```yaml
+role:      Python backend developer · applied AI (RAG, LLM agents)
+now:       full-stack developer at Zerdeli Group, a school network — 5+ internal systems in production
+study:     B.Sc. Artificial Intelligence Technologies, ENU (Astana), year 3 · GPA 3.6
+open_to:   junior backend / ML roles · Astana on-site, hybrid or remote · from February 2027
+principle: the model suggests, the server verifies — and I measure the result
+```
 
-**[qadamx-taraz](https://github.com/foxfordkz-cyber/qadamx-taraz)**
-Voice-first sales and debt ledger for small sellers (Kazakh and Russian). The LLM only drafts the sale; the FastAPI server validates it and computes balances. React + FastAPI monorepo, hackathon project.
+> [!TIP]
+> **[▶ Try to break my backend live](https://foxfordkz-cyber.github.io/#lab)** — double clicks, lost responses and a swapped amount against Qadam's sale-confirmation logic, with the server log next to it.
 
-**[qadamxbcc (Saq Bol)](https://github.com/foxfordkz-cyber/qadamxbcc)**
-Real-time anti-fraud service for money transfers: behavioural and graph risk scoring, with a cooling-off period instead of a hard block. ITU Hackathon 2026.
+### ⚡ Selected work
 
-**[teamtrustgate](https://github.com/foxfordkz-cyber/teamtrustgate)**
-Telegram bot that turns sales requests into deduplicated, RICE-prioritised Jira tickets with an LLM, with a preview before anything is created.
+<p>
+  <a href="https://github.com/foxfordkz-cyber/qadamx-taraz"><img src="assets/cards/qadam.svg" width="49%" alt="Qadam Business"></a>
+  <a href="https://foxfordkz-cyber.github.io/"><img src="assets/cards/graph-rag.svg" width="49%" alt="Graph-RAG"></a>
+  <a href="https://github.com/foxfordkz-cyber/qadamxbcc"><img src="assets/cards/saq-bol.svg" width="49%" alt="Saq Bol"></a>
+  <a href="https://github.com/foxfordkz-cyber/teamtrustgate"><img src="assets/cards/teamtrustgate.svg" width="49%" alt="TeamTrustGate"></a>
+  <a href="https://github.com/foxfordkz-cyber/qadamxpavlodar"><img src="assets/cards/green-pavlodar.svg" width="49%" alt="Green Pavlodar"></a>
+  <a href="https://github.com/foxfordkz-cyber/qarzhy"><img src="assets/cards/otbasy.svg" width="49%" alt="Otbasy Budget"></a>
+</p>
 
-## In progress
+<details>
+<summary><b>📸 Graph-RAG Studio — screenshot</b></summary>
+<br>
+<img src="assets/rag-studio.png" alt="Graph-RAG Studio: document upload and change analysis" width="100%">
+</details>
 
-Thesis project: multimodal Graph-RAG over technical PDF/DOCX documents (FastAPI, Qdrant, Neo4j). The repository is private for now; I will link it here when it is public.
+### 🛠️ Stack
 
-## Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,docker,linux,ts,react,nextjs,nodejs,threejs,pytorch,cloudflare,kotlin,githubactions&theme=dark&perline=14" alt="Python, FastAPI, PostgreSQL, Docker, Linux, TypeScript, React, Next.js, Node.js, Three.js, PyTorch, Cloudflare, Kotlin, GitHub Actions">
+</p>
 
-Python, FastAPI, Pydantic, pytest, Docker, GitHub Actions, SQLite/PostgreSQL, TypeScript/React.
+<p align="center"><code>RAG / GraphRAG</code> <code>hybrid search · BM25 · dense · RRF</code> <code>reranking</code> <code>LLM agents</code> <code>Qdrant</code> <code>Neo4j</code> <code>evals · Recall@k · MRR · nDCG</code></p>
+
+### 📊 Activity
+
+<img src="assets/generated/activity.svg" alt="Contribution activity for the last 12 months" width="100%">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/generated/snake-light.svg">
+  <img src="assets/generated/snake.svg" alt="Snake eating my contribution graph" width="100%">
+</picture>
+
+### 🧭 How I work
+
+- **AI suggests, code decides.** Money, permissions and facts are checked on the server, never trusted from a model.
+- **Numbers over adjectives.** Every claim above comes with a measurement — code walkthroughs in [ENGINEERING.md](ENGINEERING.md).
+- **Ship it.** Live demos, public APIs, and tests that run in CI.
+
+<p align="center"><sub>🇰🇿 Қазақша · Русский · English (B2) — Astana, Kazakhstan · visuals refresh daily via GitHub Actions</sub></p>
