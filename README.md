@@ -1,5 +1,9 @@
 <a href="https://foxfordkz-cyber.github.io/"><img src="assets/banner.svg" alt="Damir Karabek — Python backend · applied AI" width="100%"></a>
 
+**Damir Karabek** · Python backend · applied AI · Astana, Kazakhstan
+
+I build APIs with FastAPI and PostgreSQL and add LLM features where the model suggests and the server checks the result. Open to junior backend / ML roles from February 2027. The code to read first is [right below](#-start-with-the-code); the longer walkthrough is in [ENGINEERING.md](ENGINEERING.md).
+
 <p align="center">
   <a href="https://foxfordkz-cyber.github.io/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=FF4F1F&center=true&vCenter=true&width=760&height=44&lines=%D0%A1%D3%99%D0%BB%D0%B5%D0%BC!+I'm+Damir+%F0%9F%91%8B;Python+backend+%C2%B7+applied+AI+%F0%9F%90%8D;AI+suggests+%E2%86%92+the+server+verifies+%E2%9C%85;2nd+place+%C2%B7+Digital+Taraz+2026+%F0%9F%8F%86;Open+to+work+%C2%B7+Astana+%C2%B7+Feb+2027+%F0%9F%9A%80" alt="Typing intro"></a>
 </p>
@@ -13,6 +17,14 @@
   <img src="https://komarev.com/ghpvc/?username=foxfordkz-cyber&color=0b0b0d&style=for-the-badge&label=%E2%9C%A6+VIEWS" alt="Profile views">
 </p>
 
+### 🔎 Start with the code
+
+Three short reads. Each link opens the file that backs the claim.
+
+1. **Money under concurrency** — [`stripe-wallet-service` · tests/test_orders_race.py](https://github.com/foxfordkz-cyber/stripe-wallet-service/blob/main/tests/test_orders_race.py). A $100 wallet, two $80 orders paid at once. The test holds the first transaction on the wallet lock, uses `pg_blocking_pids` to prove the second one is waiting, then lets go: one payment goes through, the other gets `409 insufficient_funds`.
+2. **What the model decides, what Python checks** — [deduplicator.py](https://github.com/foxfordkz-cyber/teamtrustgate/blob/main/deduplicator.py) and [scorer.py](https://github.com/foxfordkz-cyber/teamtrustgate/blob/main/scorer.py) in `teamtrustgate`. The model proposes duplicate Jira keys and score components. Python keeps only keys that Jira actually returned, clamps the inputs and computes the priority itself.
+3. **An eval that admits its limits** — [`agent-diff-guard` · evals/real](https://github.com/foxfordkz-cyber/agent-diff-guard/tree/main/evals/real). 20 public PRs written by AI coding agents, one finding. The write-up says one finding is too few to measure accuracy and lists what the sample cannot show.
+
 ### 🧠 About me
 
 ```yaml
@@ -24,7 +36,7 @@ principle: the model suggests, the server verifies — and I measure the result
 ```
 
 > [!TIP]
-> **[▶ Try to break my backend live](https://foxfordkz-cyber.github.io/#lab)** — double clicks, lost responses and a swapped amount against Qadam's sale-confirmation logic, with the server log next to it.
+> **[▶ break-my-backend: try it live](https://foxfordkz-cyber.github.io/#lab)** — an interactive demo on my portfolio: send double clicks, lost responses and a swapped amount at a backend and watch the server log next to it.
 
 ### ⚡ Selected work
 
@@ -64,7 +76,7 @@ principle: the model suggests, the server verifies — and I measure the result
 ### 🧭 How I work
 
 - **AI suggests, code decides.** Money, permissions and facts are checked on the server, never trusted from a model.
-- **Numbers over adjectives.** Every claim above comes with a measurement — code walkthroughs in [ENGINEERING.md](ENGINEERING.md).
+- **Evidence over adjectives.** A claim should point to a test or an eval, and say where the evidence stops — walkthroughs in [ENGINEERING.md](ENGINEERING.md).
 - **Ship it.** Live demos, public APIs, and tests that run in CI.
 
 <p align="center"><sub>🇰🇿 Қазақша · Русский · English (B2) — Astana, Kazakhstan · visuals refresh daily via GitHub Actions</sub></p>
