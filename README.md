@@ -4,6 +4,8 @@
 
 I build APIs with FastAPI and PostgreSQL and add LLM features where the model suggests and the server checks the result. Open to junior backend / ML roles from February 2027. The code to read first is [right below](#-start-with-the-code); the longer walkthrough is in [ENGINEERING.md](ENGINEERING.md).
 
+[Portfolio](https://foxfordkz-cyber.github.io/) · [Resume (PDF)](https://foxfordkz-cyber.github.io/Karabek_Damir_Resume_RU.pdf) · [All repositories](https://github.com/foxfordkz-cyber?tab=repositories)
+
 <p align="center">
   <a href="https://foxfordkz-cyber.github.io/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=FF4F1F&center=true&vCenter=true&width=760&height=44&lines=%D0%A1%D3%99%D0%BB%D0%B5%D0%BC!+I'm+Damir+%F0%9F%91%8B;Python+backend+%C2%B7+applied+AI+%F0%9F%90%8D;AI+suggests+%E2%86%92+the+server+verifies+%E2%9C%85;2nd+place+%C2%B7+Digital+Taraz+2026+%F0%9F%8F%86;Open+to+work+%C2%B7+Astana+%C2%B7+Feb+2027+%F0%9F%9A%80" alt="Typing intro"></a>
 </p>
@@ -36,7 +38,7 @@ principle: the model suggests, the server verifies — and I measure the result
 ```
 
 > [!TIP]
-> **[▶ break-my-backend: try it live](https://foxfordkz-cyber.github.io/#lab)** — an interactive demo on my portfolio: send double clicks, lost responses and a swapped amount at a backend and watch the server log next to it.
+> **[▶ break-my-backend: try it live](https://foxfordkz-cyber.github.io/#lab)** — a small in-memory demo on my portfolio, separate from the PostgreSQL wallet above. Send several payments with one `Idempotency-Key`: the first gets `201`, the repeats get `200`. Change the amount under the same key and you get `409`.
 
 ### ⚡ Selected work
 
