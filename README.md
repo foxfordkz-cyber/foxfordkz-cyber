@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://foxfordkz-cyber.github.io/"><img src="https://img.shields.io/badge/%E2%86%97-Portfolio-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="Portfolio"></a>
-  <a href="https://foxfordkz-cyber.github.io/Karabek_Damir_Resume_RU.pdf"><img src="https://img.shields.io/badge/%E2%86%97-Resume-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="Resume"></a>
+  <a href="https://foxfordkz-cyber.github.io/Karabek_Damir_Resume_EN.pdf"><img src="https://img.shields.io/badge/%E2%86%97-Resume-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="Resume"></a>
   <a href="https://www.linkedin.com/in/damir-karabek/"><img src="https://img.shields.io/badge/%E2%86%97-LinkedIn-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="LinkedIn"></a>
   <a href="https://t.me/kayen003"><img src="https://img.shields.io/badge/%E2%86%97-Telegram-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="Telegram"></a>
   <a href="mailto:karabekdamir555@gmail.com"><img src="https://img.shields.io/badge/%E2%86%97-Email-0b0b0d?style=for-the-badge&labelColor=ff4f1f" alt="Email"></a>
@@ -24,7 +24,7 @@ principle: the model suggests, the server verifies — and I measure the result
 ```
 
 > [!TIP]
-> **[▶ Try to break my backend live](https://foxfordkz-cyber.github.io/#lab)** — double clicks, lost responses and a swapped amount against Qadam's sale-confirmation logic, with the server log next to it.
+> **[▶ Try to break my backend live](https://foxfordkz-cyber.github.io/#lab)** — double clicks, a swapped amount, request bursts and SQL injection against [break-my-backend](https://github.com/foxfordkz-cyber/break-my-backend), my FastAPI service. Every answer comes from the server. It sleeps when idle, so the first one can take up to a minute.
 
 ### ⚡ Selected work
 
@@ -33,6 +33,8 @@ principle: the model suggests, the server verifies — and I measure the result
   <a href="https://foxfordkz-cyber.github.io/"><img src="assets/cards/graph-rag.svg" width="49%" alt="Graph-RAG"></a>
   <a href="https://gymd.zerdeliportald.workers.dev"><img src="assets/cards/gymd.svg" width="49%" alt="Gymd"></a>
   <a href="https://github.com/foxfordkz-cyber/break-my-backend"><img src="assets/cards/break-my-backend.svg" width="49%" alt="Break My Backend"></a>
+  <a href="https://github.com/foxfordkz-cyber/stripe-wallet-service"><img src="assets/cards/stripe-wallet-service.svg" width="49%" alt="Stripe Wallet Service"></a>
+  <a href="https://github.com/foxfordkz-cyber/agent-diff-guard"><img src="assets/cards/agent-diff-guard.svg" width="49%" alt="Agent Diff Guard"></a>
   <a href="https://github.com/foxfordkz-cyber/qadamxbcc"><img src="assets/cards/saq-bol.svg" width="49%" alt="Saq Bol"></a>
   <a href="https://github.com/foxfordkz-cyber/teamtrustgate"><img src="assets/cards/teamtrustgate.svg" width="49%" alt="TeamTrustGate"></a>
   <a href="https://github.com/foxfordkz-cyber/qadamxpavlodar"><img src="assets/cards/green-pavlodar.svg" width="49%" alt="Green Pavlodar"></a>
@@ -66,7 +68,7 @@ principle: the model suggests, the server verifies — and I measure the result
 ### 🧭 How I work
 
 - **AI suggests, code decides.** Money, permissions and facts are checked on the server, never trusted from a model.
-- **Numbers over adjectives.** Every claim above comes with a measurement — code walkthroughs in [ENGINEERING.md](ENGINEERING.md).
+- **Numbers over adjectives.** Three claims with their test, CI run and data are linked in the [proof section](https://foxfordkz-cyber.github.io/#proof), code walkthroughs are in [ENGINEERING.md](ENGINEERING.md).
 - **Ship it.** Live demos, public APIs, and tests that run in CI.
 
 <p align="center"><sub>🇰🇿 Қазақша · Русский · English (B2) — Astana, Kazakhstan · visuals refresh daily via GitHub Actions</sub></p>
